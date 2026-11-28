@@ -1,10 +1,54 @@
 [
   {
+    "id": 58,
+    "title": "Shin chan: Shiro and the Coal Town",
+    "type": "game",
+    "parentGame": "",
+    "youtubeUrl": "",
+    "ip": "shin chan",
+    "image": "images/shinchansatct.jpg",
+    "platform": "Reviewed on Nintendo Switch",
+    "score": 7,
+    "date": "November 23, 2026",
+    "featured": false,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Shin Chan: Shiro and the Coal Town, the sequel to Summer Vacation, keeps its relaxing collectathon formula and the series' silly charm while upgrading the gameplay in a few key ways."
+      },
+      {
+        "type": "heading",
+        "text": "Chill Town"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shiro and the Coal Town is a very simple game. You explore and collect plants and minerals, catch bugs with a net, and catch fish and crustaceans with your fishing gear. There are many different types to find, which not only complete missions but also fill out your collections. It's a collectathon at its core, but a mission-focused one, with a story that doesn't pressure players who simply want to wander, while still giving direction to those who want to see it progress.\n\nIt's a wonderful place to be and explore thanks to the art style. The crude Shin Chan art against gorgeous backgrounds was already worked in Summer Vacation, and it has only been upgraded in the sequel.\n\nThat said, when a quest asks for 50 of a single item, the game starts to feel grindy. Since items spawn randomly, this can leave you stuck playing day after day, unlucky with spawns. The rewards are usually meaningful, though, unlocking new areas on the map or items that help in the long run.\n\nVendors and bulletin boards, where items can be bought or traded, help alleviate this, but they don't bypass the grind. Still, it can be a relaxing experience, finding new bugs and fish to add to the collection and occasionally completing a story mission to move the plot forward."
+      },
+      {
+        "type": "heading",
+        "text": "Pun Chan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shiro and the Coal Town is a self-contained story, so there's no need to have played Summer Vacation or watched Shin Chan. For those who have, the game captures the show's silly and lighthearted nature perfectly. The story develops in two places: the grandparents' hometown and the surreal Coal Town, where something bad is about to happen and Shin Chan is the one who has to stop it. Missions unlock new areas, which also brings in more and more of the cast gradually, and most main quests are voiced by the original cast. At the end of each day, you return home and tell the family about your adventures in Coal Town, and everyone collectively asks \"you sure you didn't dream that?\"\n\nThe story is incredible. Discovering Coal Town and slowly unveiling the problems within is a blast, and it gets seriously crazy towards the end. It's a solid Shin Chan plot that really goes places.\n\nThe localization is awesome. The writing is very pun-heavy and direct translations wouldn't work, so the game comes up with brand new puns that land in English. Voice acting is Japanese only, despite the game offering many text languages."
+      },
+      {
+        "type": "heading",
+        "text": "Cooking with Coal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beyond the collecting missions, the game offers a few other gameplay loops to dip into.\n\nThe first is the Coal Town restaurant. The owner has side missions that revolve around finding new recipes, and once per day a customer gives a vague description of a dish that you have to guess from the menu. Getting it right pays well, which helps ease some of that collectible grind.\n\nThere's also a mini game: trolley races. It's a 1v1 race on rails where you hold the accelerator but release it on tight turns, or the trolley comes to a full stop and you lose points. There's a lot to unlock here too, including new trolleys and parts that help you win races, and the races themselves are a good way to farm the minerals needed for missions."
+      }
+    ],
+    "verdict": "It's not the most ambitious game, and it can get repetitive and grindy at times, but it captures Shin Chan's style perfectly and tells an incredible story."
+  },
+  {
     "id": 57,
     "title": "Jujutsu Kaisen: Cursed Clash",
     "type": "game",
     "parentGame": "",
-    "youtubeUrl": "",
+    "youtubeUrl": "https://youtu.be/i4xV9oZtjlE",
     "ip": "jujutsu kaisen",
     "image": "images/jjkcc.jpg",
     "platform": "Reviewed on PS5",
@@ -263,7 +307,7 @@
     "youtubeUrl": "https://youtu.be/9sWUOAXwfp0",
     "ip": "demon slayer",
     "image": "images/dsstb.jpg",
-    "platform": "Reviewed on PS5",
+    "platform": "Reviewed on Nintendo Switch",
     "score": 6,
     "date": "October 20, 2026",
     "featured": false,
@@ -866,7 +910,7 @@
     "platform": "Reviewed on PC",
     "score": 8,
     "date": "July 22, 2026",
-    "featured": true,
+    "featured": false,
     "content": [
       {
         "type": "paragraph",
