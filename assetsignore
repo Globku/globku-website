@@ -1,0 +1,9 @@
+wrangler.jsonc
+.assetsignore
+admin.html
+server.py
+*.bat
+*.md
+.git
+.gitignore
+node_modules
