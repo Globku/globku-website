@@ -1,10 +1,80 @@
 let reviews = [];
 
+const SITE_NAME = 'Globku';
+const DEFAULT_TITLE = 'Globku — Anime Game Reviews';
+const DEFAULT_DESC = document.querySelector('meta[name="description"]')
+  ? document.querySelector('meta[name="description"]').getAttribute('content') : '';
+
+function slugify(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/['’]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+// Words that can never be a review address (real pages and folders on the site)
+const RESERVED_SLUGS = ['reviews', 'about', 'admin', 'css', 'js', 'images', 'index', '404'];
+
+function imageBase(review) {
+  return String(review.image || '').replace(/^images\//, '').replace(/\.[a-z0-9]+$/i, '');
+}
+
+// Default address: taken from the image name. For a DLC the game part is dropped:
+// dbfz_goku -> goku (and mhojendeavor -> endeavor when the game is mhoj)
+function defaultSlug(review, parentSlug) {
+  const file = imageBase(review);
+  if (!file) return slugify(review.title);
+  if (review.type !== 'dlc') return slugify(file) || slugify(review.title);
+  let name = file;
+  if (name.includes('_')) {
+    name = name.slice(name.indexOf('_') + 1);
+  } else if (parentSlug && slugify(name).startsWith(parentSlug) && slugify(name).length > parentSlug.length) {
+    name = slugify(name).slice(parentSlug.length);
+  }
+  return slugify(name) || slugify(review.title);
+}
+
+// A saved slug is kept, unless it is just the old title-based default
+function wantedSlug(review, parentSlug) {
+  const saved = slugify(review.slug);
+  const oldDefault = slugify(review.title);
+  if (saved && saved !== oldDefault && saved !== oldDefault + '-' + review.id) return saved;
+  return defaultSlug(review, parentSlug) || 'review-' + review.id;
+}
+
+// Games live at /game, DLC at /game/dlc. Every address is unique and stable.
+function assignSlugs() {
+  const usedGames = new Set(RESERVED_SLUGS);
+  reviews.filter(r => r.type !== 'dlc').forEach(r => {
+    let slug = wantedSlug(r, '');
+    if (usedGames.has(slug)) slug = slug + '-' + r.id;
+    usedGames.add(slug);
+    r.slug = slug;
+  });
+  const usedDlc = {};
+  reviews.filter(r => r.type === 'dlc').forEach(r => {
+    const parent = reviews.find(p => p.type !== 'dlc' && p.title.toLowerCase() === String(r.parentGame || '').toLowerCase());
+    const parentSlug = parent ? parent.slug : (slugify(r.parentGame) || 'dlc');
+    let slug = wantedSlug(r, parentSlug);
+    usedDlc[parentSlug] = usedDlc[parentSlug] || new Set();
+    if (usedDlc[parentSlug].has(slug)) slug = slug + '-' + r.id;
+    usedDlc[parentSlug].add(slug);
+    r.slug = slug;
+    r.parentSlug = parentSlug;
+  });
+}
+
+function reviewPath(review) {
+  return review.type === 'dlc' ? '/' + review.parentSlug + '/' + review.slug : '/' + review.slug;
+}
+
 function loadReviews() {
   fetch('reviews.json')
     .then(r => r.json())
     .then(data => {
       reviews = data;
+      assignSlugs();
       // Update dynamic review count stat (main games only, DLC reviews excluded)
       const countEl = document.getElementById('review-count-stat');
       if (countEl) {
@@ -15,10 +85,11 @@ function loadReviews() {
       initHome();
       buildFilterBar();
       initReviews();
-      handleHash();
+      route(false);
     })
     .catch(() => {
       console.warn('Could not load reviews.json');
+      route(false);
     });
 }
 
@@ -45,8 +116,10 @@ function renderCard(review, clickable = true) {
     ? `<div class="card-dlc-count"><span class="dlc-accordion-icon">▸</span> ${dlcCount} DLC ${dlcCount === 1 ? 'Review' : 'Reviews'}</div>`
     : '';
 
+  const tag = clickable ? 'a' : 'div';
+  const href = clickable ? ` href="${reviewPath(review)}"` : '';
   return `
-    <div class="review-card${isDlc ? ' review-card--dlc' : ''}" ${clickable ? `onclick="openReview(${review.id})"` : ''}>
+    <${tag} class="review-card${isDlc ? ' review-card--dlc' : ''}"${href}>
       ${img}
       <div class="card-body">
         ${dlcLabel}
@@ -62,24 +135,94 @@ function renderCard(review, clickable = true) {
           </div>
         </div>
       </div>
-    </div>
+    </${tag}>
   `;
 }
 
-function navigateTo(pageId) {
+// ── ROUTER ──
+function showPage(pageId) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-  document.getElementById(pageId).classList.add('active');
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    a.classList.toggle('active', a.dataset.page === pageId);
-  });
   document.getElementById('review-detail').classList.remove('active');
-  history.pushState(null, '', ' ');
-  window.scrollTo(0, 0);
+  const isReviewDetail = pageId === 'review-detail';
+  const target = document.getElementById(pageId);
+  if (target) target.classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.classList.toggle('active', a.dataset.page === (isReviewDetail ? 'page-reviews' : pageId));
+  });
 }
 
-function openReview(id) {
-  const review = reviews.find(r => r.id === id);
-  if (!review) return;
+function setMeta(title, desc, path) {
+  document.title = title;
+  const d = document.querySelector('meta[name="description"]');
+  if (d) d.setAttribute('content', desc);
+  const c = document.querySelector('link[rel="canonical"]');
+  if (c) c.setAttribute('href', location.origin + path);
+}
+
+function plainText(markdown, max) {
+  const t = String(markdown || '').replace(/[*_`#>\[\]]/g, '').replace(/\s+/g, ' ').trim();
+  return t.length > max ? t.slice(0, max - 1).trim() + '…' : t;
+}
+
+function navigate(path) {
+  const current = location.pathname.replace(/\/+$/, '') || '/';
+  const next = path.replace(/\/+$/, '') || '/';
+  if (current === next) { window.scrollTo(0, 0); return; }
+  history.pushState(null, '', path);
+  route(true);
+}
+
+function route(scrollTop) {
+  let path = location.pathname.replace(/\/index\.html$/, '/').replace(/\/+$/, '') || '/';
+
+  // Old links like /#review-12 are sent to the new review URL
+  const legacy = location.hash.match(/^#review-(\d+)$/);
+  if (legacy) {
+    const old = reviews.find(r => r.id === parseInt(legacy[1]));
+    if (old) {
+      history.replaceState(null, '', reviewPath(old));
+      path = reviewPath(old);
+    }
+  }
+
+  if (path === '/') {
+    showPage('page-home');
+    setMeta(DEFAULT_TITLE, DEFAULT_DESC, '/');
+  } else if (path === '/reviews') {
+    showPage('page-reviews');
+    setMeta('All Reviews | ' + SITE_NAME, DEFAULT_DESC, '/reviews');
+  } else if (path === '/about') {
+    showPage('page-about');
+    setMeta('About | ' + SITE_NAME, DEFAULT_DESC, '/about');
+  } else {
+    const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+    let review = null;
+    if (parts.length === 1) {
+      review = reviews.find(r => r.type !== 'dlc' && r.slug === parts[0]);
+    } else if (parts.length === 2) {
+      review = reviews.find(r => r.type === 'dlc' && r.parentSlug === parts[0] && r.slug === parts[1]);
+      // first-version links: /reviews/<title-slug>
+      if (!review && parts[0] === 'reviews') {
+        review = reviews.find(r => slugify(r.title) === parts[1]);
+        if (review) history.replaceState(null, '', reviewPath(review));
+      }
+    }
+    if (review) {
+      renderReview(review);
+    } else {
+      showNotFound();
+    }
+  }
+
+  if (scrollTop) window.scrollTo(0, 0);
+}
+
+function showNotFound() {
+  showPage('page-404');
+  setMeta('Page not found | ' + SITE_NAME, DEFAULT_DESC, location.pathname);
+}
+
+function renderReview(review) {
 
   const detail = document.getElementById('review-detail');
   const heroImg = review.image
@@ -111,13 +254,13 @@ function openReview(id) {
         </button>
         <div class="dlc-accordion-body" style="max-height:${5 * 48}px; overflow-y:auto;">
           ${dlcChildren.map(d => `
-            <div class="dlc-accordion-item" onclick="openReview(${d.id})">
+            <a class="dlc-accordion-item" href="${reviewPath(d)}">
               <span class="dlc-accordion-title">${d.title}</span>
               <div class="dlc-accordion-right">
                 <span class="dlc-accordion-date">${d.date}</span>
                 ${bushiImg(d.score, 'small')}
               </div>
-            </div>
+            </a>
           `).join('')}
         </div>
       </div>`
@@ -127,7 +270,7 @@ function openReview(id) {
     ${heroImg}
     <div class="review-detail-hero">
       <div class="review-detail-inner">
-        <button class="back-btn" onclick="closeReview()">← Back to reviews</button>
+        <a class="back-btn" href="/reviews">← Back to reviews</a>
         ${dlcParentLine}
         <h1 class="review-detail-title">${review.title}</h1>
         <div class="review-detail-meta-row">
@@ -158,32 +301,19 @@ function openReview(id) {
     </div>
   `;
 
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-  detail.classList.add('active');
-  history.pushState(null, '', '#review-' + id);
-  window.scrollTo(0, 0);
-}
-
-function closeReview() {
-  document.getElementById('review-detail').classList.remove('active');
-  navigateTo('page-reviews');
-}
-
-function handleHash() {
-  const hash = window.location.hash;
-  if (hash.startsWith('#review-')) {
-    const id = parseInt(hash.replace('#review-', ''));
-    if (!isNaN(id)) {
-      openReview(id);
-      return true;
-    }
-  }
-  return false;
+  showPage('review-detail');
+  const firstParagraph = (review.content || []).find(b => b.type !== 'heading' && b.text);
+  setMeta(
+    (review.type === 'dlc' && review.parentGame ? review.title + ' (' + review.parentGame + ' DLC)' : review.title) + ' Review | ' + SITE_NAME,
+    plainText(firstParagraph ? firstParagraph.text : review.verdict, 155) || DEFAULT_DESC,
+    reviewPath(review)
+  );
 }
 
 function initHome() {
   const featured = reviews
     .filter(r => r.featured)
+    .sort((a, b) => (a.featuredSlot || 99) - (b.featuredSlot || 99))
     .slice(0, 3);
   document.getElementById('home-reviews').innerHTML = featured.map(r => renderCard(r)).join('');
 }
@@ -265,12 +395,17 @@ function initReviews(filter = 'all') {
 document.addEventListener('DOMContentLoaded', () => {
   loadReviews();
 
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      navigateTo(a.dataset.page);
-    });
+  // Internal links navigate without a full reload, but still behave like real
+  // links (open in new tab, copy address, etc.)
+  document.addEventListener('click', e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest('a[href]');
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    const href = a.getAttribute('href');
+    if (!href || !href.startsWith('/') || href.startsWith('//')) return;
+    e.preventDefault();
+    navigate(href);
   });
 
-  
+  window.addEventListener('popstate', () => route(false));
 });

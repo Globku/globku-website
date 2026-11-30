@@ -1,16 +1,64 @@
 [
   {
-    "id": 58,
-    "title": "Shin chan: Shiro and the Coal Town",
+    "id": 59,
+    "title": "Dragon Ball Xenoverse",
+    "slug": "dbxenoverse",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "",
+    "ip": "dragon ball",
+    "image": "images/dbxenoverse.jpg",
+    "platform": "Reviewed on PS5",
+    "score": 6,
+    "date": "November 30, 2026",
+    "featured": false,
+    "featuredSlot": 0,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Xenoverse lets you create your own character and tasks you with fixing the Dragon Ball timeline. Finally, Dragon Ball fans can insert themselves right into their favorite story! The problem comes when you actually play it."
+      },
+      {
+        "type": "heading",
+        "text": "Time Patterns"
+      },
+      {
+        "type": "paragraph",
+        "text": "Xenoverse starts with creating your own Dragon Ball character. You can pick from 5 different races, but Saiyans clearly received the most attention, which leaves players feeling like they're missing out if they pick any of the others.\n\nTrunks summons you to help fix the Dragon Ball timeline. New villains are altering key events, and as a Time Patroller your mission is to stop them and correct it. This lets you replay the Dragon Ball story while inserting your own character into it. The promise is exciting, but it quickly becomes formulaic. The villains have buffed the heroes' enemies with a purple aura, so you join in to help restore the timeline, and you repeat this process across every major arc before finally confronting the main villain directly. The writing is also awkward and confusing, often contradicting itself or doing a poor job of explaining key plot points.\n\nOverall, Xenoverse delivers the Dragon Ball power fantasy of becoming part of the story, but the fan service comes paired with very poor writing and a repetitive structure."
+      },
+      {
+        "type": "heading",
+        "text": "Kaio-Can't"
+      },
+      {
+        "type": "paragraph",
+        "text": "On the gameplay side, the game also feels rough. Each race has its own melee combos, which can be mixed with any 4 skills and a couple of ultimates of your choice. The moveset customization is a great concept, but the combat itself feels very restrictive. There aren't many combo options or opportunities for expression outside the skills you pick, attacks often miss when they shouldn't because of tracking issues, and some things depend on the opponent's size and position on stage. Situational combos aren't inherently bad, but none of this feels intentional. It feels inconsistent, like an undercooked prototype.\n\nCombat revolves around a stamina system that drains every time you block an attack. You can spend 2 bars to vanish out of a combo, or 3 to use an Evasive Skill. Once an opponent's stamina breaks, they're knocked down for a very long time, which allows for some freedom in combo extensions and is the only reliable way to land most ultimates, since they have a very long startup, barring a few exceptions."
+      },
+      {
+        "type": "heading",
+        "text": "Spirit Bummer"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can go online and play with or against other players in different game modes.\n\nParallel Quests are this game's side missions. They're repetitive padding that recreates story mission scenarios with swapped characters, and their main purpose is to earn skills and ultimates, which drop randomly. The problem is that the drop rates are so low that hunting for a single skill can take more than 10 attempts. You can run them solo or with a party of 3 players, but playing with others actually makes things worse in most cases. If the skill you're hunting doesn't drop, you can retry immediately when playing solo. Online, you have to finish the mission before you can try again.\n\nOn the PvP side, the game comes with lobbies and a few game modes: 1v1, 2v2 and 3v3 battles. The features are appreciated, but the netcode is atrocious. It's delay-based and extremely unstable. One day it's okay, and the next the same opponent is jittering and teleporting all over the place. The tracking issues get even worse online, which makes this whole side of the game very hard to commit to.\n\nMany of your skill options are also completely useless in PvP. You still have some freedom of choice and can make interesting builds, but it leaves the PvE and PvP sides of the game feeling very disconnected, despite playing both with the same character."
+      }
+    ],
+    "verdict": "Xenoverse delivers on the fantasy of inserting your own character into the Dragon Ball universe, but sadly doesn't go beyond that. Everything else feels like a promising but undercooked prototype."
+  },
+  {
+    "id": 58,
+    "title": "Shin chan: Shiro and the Coal Town",
+    "slug": "shinchansatct",
+    "type": "game",
+    "parentGame": "",
+    "youtubeUrl": "https://youtu.be/WwUvj_nuHck",
     "ip": "shin chan",
     "image": "images/shinchansatct.jpg",
     "platform": "Reviewed on Nintendo Switch",
     "score": 7,
     "date": "November 23, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -46,6 +94,7 @@
   {
     "id": 57,
     "title": "Jujutsu Kaisen: Cursed Clash",
+    "slug": "jjkcc",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/i4xV9oZtjlE",
@@ -55,6 +104,7 @@
     "score": 4,
     "date": "November 18, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -90,6 +140,7 @@
   {
     "id": 56,
     "title": "Phoenix Cyclops",
+    "slug": "phoenixcyclops",
     "type": "dlc",
     "parentGame": "Marvel TOKON: Fighting Souls",
     "youtubeUrl": "https://youtu.be/DOhZ2U3gx6s",
@@ -99,6 +150,7 @@
     "score": 8,
     "date": "November 13, 2026",
     "featured": true,
+    "featuredSlot": 1,
     "content": [
       {
         "type": "paragraph",
@@ -126,6 +178,7 @@
   {
     "id": 55,
     "title": "Dragon Ball: Sparking! ZERO",
+    "slug": "dbsz",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/inH1lDiKTn8",
@@ -135,6 +188,7 @@
     "score": 7,
     "date": "November 12, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -170,6 +224,7 @@
   {
     "id": 54,
     "title": "Demon Slayer: The Hinokami Chronicles 2",
+    "slug": "dshc2",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/dE4cH1gmV88",
@@ -179,6 +234,7 @@
     "score": 8,
     "date": "November 4, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -214,6 +270,7 @@
   {
     "id": 53,
     "title": "Attack on Titan 2",
+    "slug": "aot2",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/HFv2D-7jp0Q",
@@ -223,6 +280,7 @@
     "score": 8,
     "date": "October 29, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -258,6 +316,7 @@
   {
     "id": 52,
     "title": "Kill la Kill - IF",
+    "slug": "klkif",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/UfHbgErzB8A",
@@ -267,6 +326,7 @@
     "score": 8,
     "date": "October 27, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -302,6 +362,7 @@
   {
     "id": 50,
     "title": "Demon Slayer: Sweep the Board",
+    "slug": "dsstb",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/9sWUOAXwfp0",
@@ -311,6 +372,7 @@
     "score": 6,
     "date": "October 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -346,6 +408,7 @@
   {
     "id": 49,
     "title": "Naruto X Boruto Ultimate Ninja Storm Connections",
+    "slug": "narutostormconnections",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/FeEoXsAiqjI",
@@ -355,6 +418,7 @@
     "score": 7,
     "date": "October 15, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -390,6 +454,7 @@
   {
     "id": 48,
     "title": "Baki Hanma: Blood Arena",
+    "slug": "bakihanmaba",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/7VsNKa_7cL8",
@@ -399,6 +464,7 @@
     "score": 6,
     "date": "October 8, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -426,6 +492,7 @@
   {
     "id": 47,
     "title": "A.O.T. Wings of Freedom",
+    "slug": "aot",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "",
@@ -435,6 +502,7 @@
     "score": 8,
     "date": "October 6, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -470,6 +538,7 @@
   {
     "id": 46,
     "title": "My Hero Academia: All's Justice",
+    "slug": "mhaaj",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/3WIw_7y3wGU",
@@ -479,6 +548,7 @@
     "score": 7,
     "date": "September 28, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -514,6 +584,7 @@
   {
     "id": 45,
     "title": "Demon Slayer: The Hinokami Chronicles",
+    "slug": "dshc",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/eF7-OQuzpsk",
@@ -523,6 +594,7 @@
     "score": 8,
     "date": "September 21, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -558,6 +630,7 @@
   {
     "id": 44,
     "title": "Jojo's Bizarre Adventure: All Star Battle R",
+    "slug": "jojoasbr",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/GmIgM41eMKg",
@@ -567,6 +640,7 @@
     "score": 5,
     "date": "September 14, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -602,6 +676,7 @@
   {
     "id": 43,
     "title": "Spy x Anya: Operation Memories",
+    "slug": "spyxanya",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/jD5hbPWeKb8",
@@ -611,6 +686,7 @@
     "score": 5,
     "date": "September 10, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -646,6 +722,7 @@
   {
     "id": 42,
     "title": "Extra Episode 3: The Unfinished Map",
+    "slug": "dlc3",
     "type": "dlc",
     "parentGame": "One Piece: World Seeker",
     "youtubeUrl": "https://youtu.be/D2_H5ipza2c",
@@ -655,6 +732,7 @@
     "score": 9,
     "date": "September 7, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -674,6 +752,7 @@
   {
     "id": 41,
     "title": "Extra Episode 2: Where Justice Lies",
+    "slug": "dlc2",
     "type": "dlc",
     "parentGame": "One Piece: World Seeker",
     "youtubeUrl": "https://youtu.be/D2_H5ipza2c",
@@ -683,6 +762,7 @@
     "score": 5,
     "date": "September 7, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -698,6 +778,7 @@
   {
     "id": 40,
     "title": "Extra Episode 1: The Void Mirror Prototype",
+    "slug": "dlc1",
     "type": "dlc",
     "parentGame": "One Piece: World Seeker",
     "youtubeUrl": "https://youtu.be/D2_H5ipza2c",
@@ -707,6 +788,7 @@
     "score": 6,
     "date": "September 7, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -726,6 +808,7 @@
   {
     "id": 39,
     "title": "One Piece: World Seeker",
+    "slug": "onepieceworldseeker",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/bhEEcNUugQ8",
@@ -735,6 +818,7 @@
     "score": 7,
     "date": "September 7, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -770,6 +854,7 @@
   {
     "id": 38,
     "title": "Captain Tsubasa 2: World Fighters",
+    "slug": "ct2wf",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/WD6f8xhYoiI",
@@ -779,6 +864,7 @@
     "score": 7,
     "date": "September 1, 2026",
     "featured": true,
+    "featuredSlot": 2,
     "content": [
       {
         "type": "paragraph",
@@ -814,6 +900,7 @@
   {
     "id": 37,
     "title": "My Hero: One's Justice 2",
+    "slug": "mhoj2",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "",
@@ -823,6 +910,7 @@
     "score": 6,
     "date": "August 15 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -858,15 +946,17 @@
   {
     "id": 36,
     "title": "Marvel TOKON: Fighting Souls",
+    "slug": "marveltokon",
     "type": "game",
     "parentGame": "",
-    "youtubeUrl": "https://youtu.be/BmzPffJPa7s?si=LQ0YsP9W7drxDjFI",
+    "youtubeUrl": "https://youtu.be/BmzPffJPa7s",
     "ip": "marvel",
     "image": "images/marveltokon.jpg",
     "platform": "Reviewed on PS5",
     "score": 9,
     "date": "August 14 2026",
     "featured": true,
+    "featuredSlot": 3,
     "content": [
       {
         "type": "paragraph",
@@ -902,6 +992,7 @@
   {
     "id": 35,
     "title": "Avatar Legends: The Fighting Game",
+    "slug": "avatarlegends",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/0Ri0BLruRgs",
@@ -911,6 +1002,7 @@
     "score": 8,
     "date": "July 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -946,6 +1038,7 @@
   {
     "id": 34,
     "title": "Dragon Ball Z: Kakarot",
+    "slug": "dbzkakarot",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/Zo8Lcxyn3LI",
@@ -955,6 +1048,7 @@
     "score": 8,
     "date": "July 10, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -990,6 +1084,7 @@
   {
     "id": 33,
     "title": "Bleach: Rebirth of Souls",
+    "slug": "bleachros",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/XkHgY_1VW20",
@@ -999,6 +1094,7 @@
     "score": 7,
     "date": "June 30, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1034,6 +1130,7 @@
   {
     "id": 32,
     "title": "Captain Tsubasa: Rise of New Champions",
+    "slug": "captaintsubasaronc",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/SZAEqy79mFg",
@@ -1043,6 +1140,7 @@
     "score": 8,
     "date": "June 23, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1078,6 +1176,7 @@
   {
     "id": 31,
     "title": "Sand Land",
+    "slug": "sandland",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/osboV6TR3Ps",
@@ -1087,6 +1186,7 @@
     "score": 7,
     "date": "June 18, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1122,6 +1222,7 @@
   {
     "id": 30,
     "title": "Naruto: The Broken Bond",
+    "slug": "narutobrokenbond",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/TppAjRvcAsQ",
@@ -1131,6 +1232,7 @@
     "score": 7,
     "date": "June 12, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1166,6 +1268,7 @@
   {
     "id": 29,
     "title": "Endeavor",
+    "slug": "endeavor",
     "type": "dlc",
     "parentGame": "My Hero: One's Justice",
     "youtubeUrl": "",
@@ -1175,12 +1278,14 @@
     "score": 7,
     "date": "June 2, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [],
     "verdict": ""
   },
   {
     "id": 28,
     "title": "Inasa",
+    "slug": "inasa",
     "type": "dlc",
     "parentGame": "My Hero: One's Justice",
     "youtubeUrl": "",
@@ -1190,12 +1295,14 @@
     "score": 8,
     "date": "June 2, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [],
     "verdict": ""
   },
   {
     "id": 27,
     "title": "My Hero: One's Justice",
+    "slug": "mhoj",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/LqYaR04FGl4",
@@ -1205,6 +1312,7 @@
     "score": 6,
     "date": "June 2, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1240,6 +1348,7 @@
   {
     "id": 26,
     "title": "Reunion of Memories",
+    "slug": "dlc",
     "type": "dlc",
     "parentGame": "One Piece Odyssey",
     "youtubeUrl": "",
@@ -1249,6 +1358,7 @@
     "score": 8,
     "date": "May 26, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1284,6 +1394,7 @@
   {
     "id": 25,
     "title": "One Piece Odyssey",
+    "slug": "onepieceodyssey",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/gZJ3I-HXE18",
@@ -1293,6 +1404,7 @@
     "score": 7,
     "date": "May 26,2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1328,6 +1440,7 @@
   {
     "id": 24,
     "title": "Goku (SSJ4 Daima)",
+    "slug": "gokussj4",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/H7bAaz9zW-Y",
@@ -1337,12 +1450,14 @@
     "score": 6,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [],
     "verdict": ""
   },
   {
     "id": 23,
     "title": "Android 21 (Lab Coat)",
+    "slug": "labcoat",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/sxwTL6zGVPE",
@@ -1352,12 +1467,14 @@
     "score": 7,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [],
     "verdict": ""
   },
   {
     "id": 22,
     "title": "Gogeta (SSJ4)",
+    "slug": "gogetassj4",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/XzoduLSOCos",
@@ -1367,6 +1484,7 @@
     "score": 9,
     "date": "May 26, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1394,6 +1512,7 @@
   {
     "id": 21,
     "title": "Super Baby 2",
+    "slug": "superbaby2",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/OAcDxBijk7w",
@@ -1403,6 +1522,7 @@
     "score": 9,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1430,6 +1550,7 @@
   {
     "id": 20,
     "title": "Master Roshi",
+    "slug": "roshi",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/jLcHgQhV4lM",
@@ -1439,6 +1560,7 @@
     "score": 9,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1466,6 +1588,7 @@
   {
     "id": 19,
     "title": "Goku (Ultra Instinct)",
+    "slug": "gokuui",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/KcnWJhk3Kxs",
@@ -1475,6 +1598,7 @@
     "score": 10,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1502,6 +1626,7 @@
   {
     "id": 18,
     "title": "Kefla",
+    "slug": "kefla",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/eEgaxY_7q6A",
@@ -1511,6 +1636,7 @@
     "score": 7,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1538,6 +1664,7 @@
   {
     "id": 17,
     "title": "Broly (Super)",
+    "slug": "brolysuper",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/kQzjiauVYhs",
@@ -1547,6 +1674,7 @@
     "score": 10,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1574,6 +1702,7 @@
   {
     "id": 16,
     "title": "Gogeta (SSGSS)",
+    "slug": "gogetablue",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/KwT8V0nXcfU",
@@ -1583,6 +1712,7 @@
     "score": 10,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1610,6 +1740,7 @@
   {
     "id": 15,
     "title": "Janemba",
+    "slug": "janemba",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/W91V51kzbz4",
@@ -1619,6 +1750,7 @@
     "score": 9,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1646,6 +1778,7 @@
   {
     "id": 14,
     "title": "Goku (GT)",
+    "slug": "gokugt",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/6q7L9-lQ2ns",
@@ -1655,6 +1788,7 @@
     "score": 9,
     "date": "May 22, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1682,6 +1816,7 @@
   {
     "id": 13,
     "title": "Videl",
+    "slug": "videl",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/JO6fXAKu7sU",
@@ -1691,6 +1826,7 @@
     "score": 8,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1718,6 +1854,7 @@
   {
     "id": 12,
     "title": "Jiren",
+    "slug": "jiren",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/1wdXuCwjHdI",
@@ -1727,6 +1864,7 @@
     "score": 7,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1754,6 +1892,7 @@
   {
     "id": 11,
     "title": "Cooler",
+    "slug": "cooler",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "",
@@ -1763,6 +1902,7 @@
     "score": 7,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1790,6 +1930,7 @@
   {
     "id": 10,
     "title": "Android 17",
+    "slug": "a17",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/YXDyq0LpRcs",
@@ -1799,6 +1940,7 @@
     "score": 7,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1826,6 +1968,7 @@
   {
     "id": 9,
     "title": "Vegeta",
+    "slug": "vegeta",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/7WobMM702iY",
@@ -1835,6 +1978,7 @@
     "score": 7,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1862,6 +2006,7 @@
   {
     "id": 8,
     "title": "Goku",
+    "slug": "goku",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/qEsmrsQIFkg",
@@ -1871,6 +2016,7 @@
     "score": 9,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1898,6 +2044,7 @@
   {
     "id": 7,
     "title": "Zamasu (Fused)",
+    "slug": "zamasu",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/Na1wrRZKiTk",
@@ -1907,6 +2054,7 @@
     "score": 8,
     "date": "May 20, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1934,6 +2082,7 @@
   {
     "id": 6,
     "title": "Vegito (SSGSS)",
+    "slug": "vegitoblue",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/Na1wrRZKiTk",
@@ -1943,6 +2092,7 @@
     "score": 8,
     "date": "May 19, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -1970,6 +2120,7 @@
   {
     "id": 5,
     "title": "Broly",
+    "slug": "broly",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/ZIo75n69bqw",
@@ -1979,6 +2130,7 @@
     "score": 10,
     "date": "May 19, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -2006,6 +2158,7 @@
   {
     "id": 3,
     "title": "Bardock",
+    "slug": "bardock",
     "type": "dlc",
     "parentGame": "Dragon Ball FighterZ",
     "youtubeUrl": "https://youtu.be/e_NtEDrfeJ4",
@@ -2015,6 +2168,7 @@
     "score": 8,
     "date": "May 19, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -2042,6 +2196,7 @@
   {
     "id": 2,
     "title": "Dragon Ball FighterZ",
+    "slug": "dbfz",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/eRWY1f3ZAxk",
@@ -2051,6 +2206,7 @@
     "score": 9,
     "date": "May 19, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
@@ -2086,6 +2242,7 @@
   {
     "id": 1,
     "title": "Naruto: Rise of a Ninja",
+    "slug": "narutoroan",
     "type": "game",
     "parentGame": "",
     "youtubeUrl": "https://youtu.be/7QsbzNljCXo",
@@ -2095,6 +2252,7 @@
     "score": 7,
     "date": "May 12, 2026",
     "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",

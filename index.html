@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
   <title>Globku — Anime Game Reviews</title>
   <meta name="description" content="Anime game reviews by Globku. 10+ years of covering the genre, because someone has to separate the cash grabs from the genuine thing.">
+  <link rel="canonical" href="/">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,20 +15,20 @@
 
   <!-- ─── NAV ─── -->
   <nav>
-    <a href="#" class="nav-logo" onclick="navigateTo('page-home'); return false;">GLOBKU</a>
+    <a href="/" class="nav-logo">GLOBKU</a>
     <ul class="nav-links">
-      <li><a href="#" data-page="page-home" class="active">Home</a></li>
-      <li><a href="#" data-page="page-reviews">Reviews</a></li>
-      <li><a href="#" data-page="page-about">About</a></li>
+      <li><a href="/" data-page="page-home" class="active">Home</a></li>
+      <li><a href="/reviews" data-page="page-reviews">Reviews</a></li>
+      <li><a href="/about" data-page="page-about">About</a></li>
     </ul>
   </nav>
 
   <!-- ─── HOME ─── -->
-  <div id="page-home" class="page active">
+  <div id="page-home" class="page">
     <section class="section home-recent">
       <div class="section-header">
         <h2 class="section-title">RECENT <span>REVIEWS</span></h2>
-        <a href="#" class="section-link" onclick="navigateTo('page-reviews'); return false;">All reviews →</a>
+        <a href="/reviews" class="section-link">All reviews →</a>
       </div>
       <div class="reviews-grid" id="home-reviews"></div>
     </section>
@@ -100,6 +102,16 @@
         </div>
       </div>
     </div>
+  </div>
+
+  <!-- ─── NOT FOUND ─── -->
+  <div id="page-404" class="page">
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">PAGE <span>NOT FOUND</span></h2>
+        <a href="/" class="section-link">Back to home →</a>
+      </div>
+    </section>
   </div>
 
   <!-- ─── REVIEW DETAIL ─── -->

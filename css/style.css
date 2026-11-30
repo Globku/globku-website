@@ -35,6 +35,7 @@ body {
 
 /* Subtle scanline texture */
 body::before {
+  display: none; /* scanlines OFF for testing: delete this line to bring them back */
   content: '';
   position: fixed;
   inset: 0;
@@ -270,6 +271,9 @@ nav {
 }
 
 .review-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
   background: var(--bg-card);
   position: relative;
   overflow: hidden;
@@ -657,6 +661,7 @@ footer {
   gap: 0.5rem;
   margin-bottom: 2rem;
   transition: color 0.2s;
+  text-decoration: none;
 }
 
 .back-btn:hover { color: var(--accent); }
@@ -962,6 +967,8 @@ footer {
 .dlc-accordion.open .dlc-accordion-body { display: block; }
 
 .dlc-accordion-item {
+  color: inherit;
+  text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
