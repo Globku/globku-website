@@ -11,8 +11,8 @@
     "platform": "Reviewed on PS5",
     "score": 7,
     "date": "December 12, 2026",
-    "featured": false,
-    "featuredSlot": 0,
+    "featured": true,
+    "featuredSlot": 1,
     "content": [
       {
         "type": "paragraph",
@@ -196,7 +196,7 @@
     "score": 8,
     "date": "November 13, 2026",
     "featured": true,
-    "featuredSlot": 1,
+    "featuredSlot": 2,
     "content": [
       {
         "type": "paragraph",
@@ -910,7 +910,7 @@
     "score": 7,
     "date": "September 1, 2026",
     "featured": true,
-    "featuredSlot": 2,
+    "featuredSlot": 3,
     "content": [
       {
         "type": "paragraph",
@@ -1001,8 +1001,8 @@
     "platform": "Reviewed on PS5",
     "score": 9,
     "date": "August 14 2026",
-    "featured": true,
-    "featuredSlot": 3,
+    "featured": false,
+    "featuredSlot": 0,
     "content": [
       {
         "type": "paragraph",
