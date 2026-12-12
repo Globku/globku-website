@@ -1,11 +1,57 @@
 [
   {
+    "id": 60,
+    "title": "Attack on Titan 3",
+    "slug": "aot3",
+    "type": "game",
+    "parentGame": "",
+    "youtubeUrl": "https://youtu.be/91XTHZVzTbw",
+    "ip": "attack on titan",
+    "image": "images/aot3.jpg",
+    "platform": "Reviewed on PS5",
+    "score": 7,
+    "date": "December 12, 2026",
+    "featured": false,
+    "featuredSlot": 0,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The biggest mistake of Attack on Titan 3 is the big number in the title. While the first two games also retold the story of Attack on Titan, they played like unique takes on the musou genre that Omega Force is so well known for. Attack on Titan 3 abandons that genre completely for an Action RPG approach, making it feel more like a brand-new series than a sequel. Fans of the first two games will find that disappointing, but if you can shake off that expectation, there's a lot to enjoy here."
+      },
+      {
+        "type": "heading",
+        "text": "Hook, Line and Titan"
+      },
+      {
+        "type": "paragraph",
+        "text": "The most important part of an Attack on Titan game is how the movement feels, and Attack on Titan 3 delivers perfectly. Zipping around in ODM gear is satisfying from the getgo, and it only gets better as you upgrade. You have better vertical control than ever, can grapple to a specific point, and can use any obstacle, or even a Titan, as a stepping stone. It all feels incredible.\n\nFor most Titans, a single hit to the nape is enough, but bigger ones must be broken first. The game rewards punishing their mistakes for bigger stamina damage, like targeting the single leg a Titan is balancing on to make it fall. Arms can be severed to shrink their stamina bar, but legs can't, which is disappointing since the previous games allowed it. Aiming at weak points also means holding a button that slows down time, which often breaks the fast pace of combat.\n\nThe star of combat is Titan behavior, which is better than ever. They're unpredictable, throw different attack strings at you, and every new Titan feels like a challenge where you first have to learn its moves. It's also an RPG at its core, with blades and ODM gear to craft and upgrade, and skills and passives that let you favor a more aggressive, mobile or defensive playstyle. But upgrades are so expensive that switching to a newly crafted piece rarely feels worth the lost damage and speed, even when it looks cooler. Titan shifting is also gone, with shifters only transforming in a cutscene."
+      },
+      {
+        "type": "heading",
+        "text": "Attack on Cutscenes"
+      },
+      {
+        "type": "paragraph",
+        "text": "The game starts with creating your own character, an experienced scout whose whole squad dies in one of your missions. Suffering from PTSD, you retreat into your workshop and slowly take on a more important role in regaining humanity's freedom.\n\nThe game covers the entire Attack on Titan story, from start to finish, with your character at the center of it. You're much less of a spectator, and more of a meaningful character, crucial in the development of technologies like the Thunder Spears. There's a lot of good cutscene work, and every single line is voiced by the original Japanese cast, except for the character you created.\n\nAt the same time, this isn't a game to learn the story for the first time. Many events happen only in recap form, even in scenes your character isn't part of, and plenty feels cut for time or budget. Historia's father never shows up on screen, for instance.\n\nThe missions themselves are mostly linear, feeding you small groups of Titans in a small area or putting you in scripted scenes with very little control and some of the worst quick time events in a video game. Load times on a base PS5 are also atrocious, taking more than 30 seconds between cutscenes."
+      },
+      {
+        "type": "heading",
+        "text": "Squad Goals"
+      },
+      {
+        "type": "paragraph",
+        "text": "You're assigned your own Reconnaissance Squad, which you build up by recruiting NPCs and take on expeditions anytime you want. Outside, you gather materials to upgrade your squad or gear, but the more you gather, the heavier you become and the more fuel you spend, until you have to return to base. If you die, you lose everything you gathered, and any squad member who doesn't make it is permanently gone, which adds stakes every time you leave the safety of the town.\n\nThis is easily the most immersive mode. From Wall Rose to Wall Maria, you slowly expand the territory and establish new bases from where to deploy new missions. It's a mode that should've been the main attraction, but it's treated as a side activity, disconnected from the story, like an open world game without a main mission.\n\nThe side content is very good though. Side missions are incredibly well written, often diving into the horror the Titans bring, and friendship missions range from emotional plot moments to stealth and races, all fully voiced. But the open world isn't free of jank, with awkward horse movement and plenty of unnecessary invisible walls. The game also has no online multiplayer, and this is where it's missed the most."
+      }
+    ],
+    "verdict": "Attack on Titan 3 is stuck between two goals and doesn't fully commit to either. It cuts too many corners to be the definitive retelling of the Attack on Titan story, and treats its open world as a side activity, making the game feel hollow. Still, this is a must-play for Attack on Titan fans."
+  },
+  {
     "id": 59,
     "title": "Dragon Ball Xenoverse",
     "slug": "dbxenoverse",
     "type": "game",
     "parentGame": "",
-    "youtubeUrl": "",
+    "youtubeUrl": "https://youtu.be/8Zh8QYG_U3A",
     "ip": "dragon ball",
     "image": "images/dbxenoverse.jpg",
     "platform": "Reviewed on PS5",
