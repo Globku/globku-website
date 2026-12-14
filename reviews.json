@@ -1,5 +1,51 @@
 [
   {
+    "id": 61,
+    "title": "Black Clover: Quartet Knights",
+    "slug": "blackcloverqk",
+    "type": "game",
+    "parentGame": "",
+    "youtubeUrl": "",
+    "ip": "black clover",
+    "image": "images/blackcloverqk.jpg",
+    "platform": "Reviewed on PS5",
+    "score": 5,
+    "date": "December 14, 2026",
+    "featured": false,
+    "featuredSlot": 0,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When you think about a Black Clover game, you don't instinctly go to Hero Shooter, and yet Quartet Knights shows the genre could actually work with this IP. But when you lack polish and crutial genre systems, you doom your game to fail before it even takes off."
+      },
+      {
+        "type": "heading",
+        "text": "Black Clutter"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quartet Knights is a 4v4 hero shooter with incredible character design. Everyone feels unique, even if they fulfill the same role. You have close-quarters specialists that deal devastating damage but must first close the gap, and snipers who are very squishy but can destroy a team if left alone. You have characters that place sheep that act as trampolines, or cupcakes that heal the team. On top of that, each character can be customized with decks of 4 cards, and the decks can change some of the moves' properties, so even the same character can play differently in another player's hands.\n\nIndividually, the cast is awesome. But in a 4v4, the game becomes a mess of particle effects, character cut-ins and killing-spree banners with huge opaque backgrounds. Visibility is a big issue.\n\nAt the core of a hero shooter though is aiming, and here the game falls short. Aim assist is too aggressive, snapping onto targets and making leading shots hard, while turning it off leaves fully manual aiming, which feels terrible on controller."
+      },
+      {
+        "type": "heading",
+        "text": "Bot Clover"
+      },
+      {
+        "type": "paragraph",
+        "text": "Multiplayer is the star of the game, but also a big letdown. There are 3 game modes: capture points, escort the payload and a treasure mode where you must first fight over capturing a key and then open a treasure chest. Easily the weakest of the three.\n\nA few systems that are mandatory in the genre are glaringly missing here. There's no kill cam, so often you don't know what killed you, and you learn nothing from the experience. You can't swap characters mid-match, which makes it impossible to win a match if you happened to get counterpicked. There's no ping system, so communicating with your random teammates is impossible.\n\nMatchmaking makes things worse. Instead of waiting for a full lobby, the game rushes to fill the empty slots with bots, in both casual and ranked matches, which leaves trying to rank up to chance."
+      },
+      {
+        "type": "heading",
+        "text": "Back to the Yami"
+      },
+      {
+        "type": "paragraph",
+        "text": "The game has a short story mode, clocking in at about 3 hours. It feels like it exists because anime games are expected to have one, but there's still some good fan service here.\n\nThe story is centered around a new original character called Karna. She time travels to escape an ambush and finds herself meeting a young Yami. It's told through original anime cutscenes, which makes it feel like you're buying a piece of the show alongside the game. There are also CG cutscenes, along with the lower-effort slideshows and talking pngs.\n\nGameplay is the weakest point here. Each mission is a brawl against characters, a fight against mindless golems or a multiplayer match against bots. The first playthrough forces you to use Asta or Yami, a restriction that feels meaningless since you're always accompanied by other characters. In fact, replaying the story not only allows for other characters, it encourages it through side objectives. But to want to replay it, it needed to be fun the first time.\n\nThere's another offline mode called Challenge mode. It plays like a tutorial of landing each character's abilities on bots, and they all have a small story told through, once again, talking pngs."
+      }
+    ],
+    "verdict": "Quartet Knights has the cast of a great hero shooter, but the noisy battlefield, bad aiming and missing genre staples keep the game from delivering."
+  },
+  {
     "id": 60,
     "title": "Attack on Titan 3",
     "slug": "aot3",
