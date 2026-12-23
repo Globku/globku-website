@@ -1,11 +1,57 @@
 [
   {
+    "id": 62,
+    "title": "Scarlet Nexus",
+    "slug": "scarletnexus",
+    "type": "game",
+    "parentGame": "",
+    "youtubeUrl": "",
+    "ip": "scarlet nexus",
+    "image": "images/scarletnexus.jpg",
+    "platform": "Reviewed on PS5",
+    "score": 8,
+    "date": "December 23, 2026",
+    "featured": false,
+    "featuredSlot": 0,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "What if cool shonen anime characters assembled a task force to fight against monsters in a post-apocalyptic world? Scarlet Nexus wins you over from the start, with its characters, setting, visuals and soundtrack. And while the game certainly has its shortcomings, it leaves you wanting to see more by the end of it."
+      },
+      {
+        "type": "heading",
+        "text": "Brainpunk Rock"
+      },
+      {
+        "type": "paragraph",
+        "text": "Scarlet Nexus is an awesome blend between an action adventure and a JRPG, and its setting, story and characters are what make it special. It takes place in a futuristic world where humanity has developed new technologies and discovered superpowers based on substances found in human brains. Each person can only have one specific power, either elemental, like fire or electricity, or something like invisibility, hyper speed or duplication, setting up a cool world straight out of a popular shonen anime.\n\nThe world is also threatened by creatures called Others, who eat human brains. This is where the protagonists Yuito and Kasane come in, two new recruits for the Other Suppression Task Force using their brainpunk powers to keep humanity safe. The story visits so many cool places, each telling a different story. Humanity has been pushed out of many of these areas, and the remains are pure works of art to behold, with the same vibe as Nier but a more shonen anime approach, which mostly shows in the characters: the lively popular girl, the guy trying to act cooler than he is, the effortlessly charming captain and so on.\n\nIt's all told through incredible CG cutscenes and dynamic visual-novel-style scenes, which work for most of the dialogue but are less ideal for action scenes. Everything is voice acted and backed by one of the coolest soundtracks in any video game."
+      },
+      {
+        "type": "heading",
+        "text": "The Other Half"
+      },
+      {
+        "type": "paragraph",
+        "text": "At the start, the game asks you to pick Yuito or Kasane, and this is more than picking the gender of the main character. It means picking an entirely different person. Both live through the story from start to finish, with paths so vastly different that the first pick shapes the whole experience. Playing as Yuito first can make Kasane look like something of a villain for a long time, until playing her later explains why she behaved that way.\n\nMany locations are the same for both characters, but seeing what happened there at a different time can give a new perception of the place, and each character has access to different areas within it. Exploration is one of the weakest parts of the game though, as it rarely feels rewarding to veer off the main path.\n\nThis is a game that has to be played twice, since a single playthrough is not enough to get the full picture. But for a game designed around that, it has a few shortcomings. Enemies don't scale up to your level, so the second playthrough starts with one-shotting everyone and not earning enough experience to unlock more talents. Every tutorial is also thrown back at you, with no option to disable it."
+      },
+      {
+        "type": "heading",
+        "text": "Telekin-Easy"
+      },
+      {
+        "type": "paragraph",
+        "text": "And the gameplay downsides don't end there unfortunately. It starts as a basic hack and slash with a light attack combo, a strong attack, launchers and air combos. Yuito fights with a sword up close, while Kasane controls knives with telekinesis from mid range. Melee attacks build the meter required to launch objects at opponents, so melee can be combined into telekinesis and followed up with more attacks. It's a cool loop, but a bit short. Most options arrive through the talent tree, so the things that could make combat cool are missing for most of a playthrough, and the talents unlock things that should've been there from the start.\n\nThere's a cool elemental layer on top. Friends fighting alongside can lend their powers, imbuing attacks with their elements. Getting wet disables dodging for a limited period but makes electricity more effective, while oil makes fire more effective. Invisibility, duplication and hyper speed can also be borrowed, becoming more effective as the bond with each character develops.\n\nStill, combat is the weakest part of the game. There aren't enough options to keep things varied, and enemies don't challenge in unique ways, so encounters feel very samey: land the melee into powers rotation, dodge the enemy animation and repeat. Only bosses break the mold, not through their movesets, but through arenas with unique mechanics."
+      }
+    ],
+    "verdict": "Scarlet Nexus's story, setting and characters have enough power to be the start of a legendary game series, but the combat can't quite keep up with them."
+  },
+  {
     "id": 61,
     "title": "Black Clover: Quartet Knights",
     "slug": "blackcloverqk",
     "type": "game",
     "parentGame": "",
-    "youtubeUrl": "",
+    "youtubeUrl": "https://youtu.be/Bg897bQu0ts",
     "ip": "black clover",
     "image": "images/blackcloverqk.jpg",
     "platform": "Reviewed on PS5",
