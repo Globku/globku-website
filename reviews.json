@@ -1,11 +1,57 @@
 [
   {
+    "id": 63,
+    "title": "One Punch Man: A Hero Nobody Knows",
+    "slug": "opmahnk",
+    "type": "game",
+    "parentGame": "",
+    "youtubeUrl": "",
+    "ip": "one punch man",
+    "image": "images/opmahnk.jpg",
+    "platform": "Reviewed on PS5",
+    "score": 3,
+    "date": "December 29, 2026",
+    "featured": false,
+    "featuredSlot": 0,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A Hero Nobody Knows invites you to create your own hero in the One Punch Man universe, climb the ranks of the Hero Association and relive the moments of Season 1. It makes you feel exactly like Saitama does in the show: bored out of his mind."
+      },
+      {
+        "type": "heading",
+        "text": "One Punch Wonder"
+      },
+      {
+        "type": "paragraph",
+        "text": "There's been a long line of anime games with character creation, but One Punch Man still manages to outdo most character creators in the genre. It doesn't have a ton of detail when editing the face, you mostly pick from a few presets, same for hair and outfits. But everything can be recolored, including skin color, so you can create a monster if you'd like. Where the creator tools shine the most, though, is in the accessories. You can equip up to 8 accessories and manipulate their scale, rotation and position. They can even clip through your character model. Every restriction these tools usually have is completely gone here, so you can make the silliest designs imaginable, and that's the most One Punch Man thing ever.\n\nThe same creation system was used to design every original enemy, so your opponents are all characters you could make or use for inspiration. The only downside is that most accessories, faces and hairstyles are bought in shops as you progress through the game, so building the character you want is going to take some time. To fully explore this creation system, you will have to suffer through the game."
+      },
+      {
+        "type": "heading",
+        "text": "Sigh-tama"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is possibly the worst fighting system in a Spike Chunsoft game, and that's saying something. Every character, including the one you created, feels sluggish. Dashes have a big startup, which makes them feel heavy. Combos have a crazy amount of hitstun, with characters flipping and turning in the air in ways that make no sense. Knockdowns are so long that you're out of the action for ages, and constantly have to wait for the opponent to get up to continue the fight.\n\nThere's very little character identity in gameplay, too, as most of them play very similarly at a base level, with special moves being the main thing that tells them apart. The exception is Saitama himself, who is practically invulnerable and will one punch any character in the roster, but only if you can stall for long enough for him to arrive at the battlefield. That shouldn't be a problem given how slow this game is.\n\nIt follows the usual Spike Chunsoft motto of \"it's meant to be fun and not competitive\", with the usual perfect-timing combo breaker mechanics, but this time the game isn't fun casually either because everything feels bad to play."
+      },
+      {
+        "type": "heading",
+        "text": "A Job Nobody Wants"
+      },
+      {
+        "type": "paragraph",
+        "text": "The story mode covers the first season of the show, but as the most inconsequential custom character of all time. You watch it all happen next to Saitama, with no impact on the story.\n\nBetween missions, jobs raise your hero rank from C to S while you interact with the cast. These jobs boil down to defeating an enemy or delivering a thing, in a lobby with a slow run speed and no sprinting or fast travel. In most games, activities like these would be optional, but every story mission has a hero rank requirement, so you have to clear a bunch of them to continue.\n\nThere's no voice acting in any side mission, nor in some story missions. When voiced, the lines often clip in both cutscenes and gameplay, giving the whole game a very low-budget feel. The only cutscenes that look okay are the ones for the main anime moments. Everything else has very little animation, with just character models talking to each other.\n\nThe game also has a barebones online mode. Lobbies only hold 2 players, the delay-based netcode is stuttery most of the time, and the only options are a couple of filters, such as turning Saitama off completely."
+      }
+    ],
+    "verdict": "A Hero Nobody Knows has one of the best character creators in anime games, but beyond that, it has no redeeming qualities."
+  },
+  {
     "id": 62,
     "title": "Scarlet Nexus",
     "slug": "scarletnexus",
     "type": "game",
     "parentGame": "",
-    "youtubeUrl": "",
+    "youtubeUrl": "https://youtu.be/IbsTWRuXJT0",
     "ip": "scarlet nexus",
     "image": "images/scarletnexus.jpg",
     "platform": "Reviewed on PS5",
